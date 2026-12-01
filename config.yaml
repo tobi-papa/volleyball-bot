@@ -18,7 +18,8 @@ gyms:
 #   min_duration_minutes: 120     minimum slot length
 #   weekdays: [Sat, Sun]          allowed days: Mon Tue Wed Thu Fri Sat Sun
 rules:
-  - {}
+  # Nothing before 9:00 (the 7:30–9:00 slot is too early for us)
+  - time_from: "09:00"
   # Example: only Saturday and Sunday from the afternoon
   # - weekdays: [Sat, Sun]
   #   time_from: "13:00"
